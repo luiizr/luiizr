@@ -1,128 +1,70 @@
-<h1 align="center"> 
-  Hey there, I'm Beto 
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h1>
-
-<p align="center">
-<!--   <a href="https://github.com/luiizr?tab=followers">
-    <img alt="followers" src="https://img.shields.io/github/followers/luiizr?color=09A5A5&style=for-the-badge">
-  </a>
-  <a href="https://www.youtube.com/@yourchannel?sub_confirmation=1">
-    <img alt="youtube subscribers" src="https://img.shields.io/youtube/channel/subscribers/UCDCHcqyeQgJ-jVSd6VJkbCw?color=09A5A5&style=for-the-badge">
-  </a> -->
-<!--   <img src="https://komarev.com/ghpvc/?username=luiizr&color=09A5A5&style=for-the-badge" alt="Profile views" /> -->
-</p>
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luiizr&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" height="150" alt="stats graph" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=luiizr&hide_border=true&background=0d1117&stroke=00bfbf&ring=00bfbf&fire=00bfbf&currStreakNum=c9d1d9&sideNums=00bfbf&currStreakLabel=00bfbf&sideLabels=00bfbf&dates=00bfbf" height="150" alt="streak graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=luiizr&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" height="150" alt="languages graph" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Luiz%20Roberto&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20TypeScript%20%E2%80%A2%20IA%20aplicada&descAlignY=60&descSize=16" />
+
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" /></a>
+<a href="mailto:luizroberto312005@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" /></a>
+<img src="https://img.shields.io/badge/Natal%20·%20RN-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff" />
+
 </div>
 
-<br>
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00BFBF&center=true&vCenter=true&width=435&lines=Systems+Analysis+student;Full-stack+developer;Tech+content+creator;Open-source+enthusiast" alt="Typing SVG" />
-</p>
+### Sobre mim
 
-<br>
+Sou desenvolvedor full stack e estou no último período de **Análise e Desenvolvimento de Sistemas no IFRN**, com o TCC já entregue.
+Gosto de criar sistemas que **resolvem problemas reais**: hubs de LLM com RAG, SDKs de análise de usabilidade, bots de IA no WhatsApp e automações que tiram trabalho manual do caminho.
 
-<p align="center">
-  I'm currently in my 5th semester of <strong><em>Systems Analysis and Development</em></strong> at <strong><em>IFRN</em></strong>, a journey that has opened many horizons and shown me countless opportunities. When I'm not coding, you'll find me gaming, reading, or playing sports :D
-</p>
+- 🏢 Há 1 ano e meio no estágio, desenvolvendo um **hub corporativo de LLMs com RAG** integrado ao ERP Protheus
+- 🎓 TCC: **FluxoSDK**, SDK de monitoramento comportamental e usabilidade com foco em LGPD
+- 🏆 Venci a **WTADS** três vezes (2023.2, 2024.1 e 2025.1)
+- 🧱 Me interesso por **Clean Architecture, Hexagonal e DDD**
 
-<br>
+---
 
-<h2 align="center">🛠 Tech Stack</h2>
+### Projetos em destaque
 
-<div align="center">
-  <h3>Frontend</h3>
-  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,typescript,javascript,html,css,tailwind,figma&theme=dark" alt="Frontend technologies" />
-  
-  <h3>Backend</h3>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,django,python,java,spring,postgres,mongodb&theme=dark" alt="Backend technologies" />
-  
-  <h3>Tools</h3>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman&theme=dark" alt="Tools" />
-</div>
+| Projeto | O que é | Stack |
+|---|---|---|
+| **[FluxoSDK](https://github.com/luiizr/FluxoSDK_Refatorado)** · *TCC* | SDK embutível que captura interações e sessões em sites de terceiros, com dashboard de métricas e privacidade por design (LGPD) | ![Angular](https://img.shields.io/badge/Angular-0d1117?style=flat-square&logo=angular&logoColor=dd0031) ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5fa04e) ![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169e1) ![Nx](https://img.shields.io/badge/Nx-0d1117?style=flat-square&logo=nx&logoColor=white) |
+| **[SocialFlow](https://github.com/luiizr/socialFlow)** | App desktop para Windows que agenda e publica no Threads, Instagram e X, com fila resiliente, publicação a partir de pastas e métricas | ![Electron](https://img.shields.io/badge/Electron-0d1117?style=flat-square&logo=electron&logoColor=9feaf9) ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ffd43b) ![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=flat-square&logo=playwright&logoColor=2ead33) |
+| **[Visual Extractor](https://github.com/luiizr/visual-extractor)** | Transforma um site em um pacote de referência visual (estilos, tokens, componentes, capturas e movimento) para uma IA reconstruir a interface | ![NestJS](https://img.shields.io/badge/NestJS-0d1117?style=flat-square&logo=nestjs&logoColor=e0234e) ![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=flat-square&logo=playwright&logoColor=2ead33) ![Prisma](https://img.shields.io/badge/Prisma-0d1117?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169e1) ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688) |
+| **[Léo](https://github.com/luiizr/LINK-DO-LEO)** | Assistente de IA no WhatsApp, rodando em VPS: registra dieta e treinos em linguagem natural, estima macros pela foto do prato e manda um resumo diário | ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5fa04e) ![Baileys](https://img.shields.io/badge/Baileys-0d1117?style=flat-square&logo=whatsapp&logoColor=25d366) ![Groq](https://img.shields.io/badge/Groq-0d1117?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=fcc624) |
+| **[AutoVagas](https://github.com/luiizr/autoVagas)** | Plataforma open source que rastreia as vagas do IMD e evita reprocessamento com snapshots SHA-256 | ![Angular](https://img.shields.io/badge/Angular-0d1117?style=flat-square&logo=angular&logoColor=dd0031) ![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169e1) ![JWT](https://img.shields.io/badge/JWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=white) |
+| **[FitHub](https://github.com/luiizr/FitHub)** | Gestão de treinos e dieta em monorepo | ![Angular](https://img.shields.io/badge/Angular-0d1117?style=flat-square&logo=angular&logoColor=dd0031) ![Nx](https://img.shields.io/badge/Nx-0d1117?style=flat-square&logo=nx&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6) |
 
-<br>
+---
 
-<h2 align="center">🌐 Connect With Me</h2>
+### Stack
 
-<div align="center">
-  <a href="https://www.youtube.com/@yourchannel" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="30">
-  </a>
-  <a href="https://www.linkedin.com/in/luiz-roberto-desenvolvedor/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30">
-  </a>
-  <a href="https://www.instagram.com/luiiz.rs/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30">
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30">
-  </a>
-  <a href="https://discord.com/invite/#" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" height="30">
-  </a>
-</div>
+**Linguagens**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178c6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=f7df1e)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=ffd43b)
+![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ed8b00)
+![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599c)
 
-<br>
+**Front-end**<br/>
+![Angular](https://img.shields.io/badge/Angular-0d1117?style=for-the-badge&logo=angular&logoColor=dd0031)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61dafb)
+![Electron](https://img.shields.io/badge/Electron-0d1117?style=for-the-badge&logo=electron&logoColor=9feaf9)
+![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=f24e1e)
 
-<h2 align="center">🔥 Featured Projects</h2>
+**Back-end e dados**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=5fa04e)
+![NestJS](https://img.shields.io/badge/NestJS-0d1117?style=for-the-badge&logo=nestjs&logoColor=e0234e)
+![Django](https://img.shields.io/badge/Django%20REST-0d1117?style=for-the-badge&logo=django&logoColor=44b78b)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169e1)
+![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=ffca28)
 
-<div align="center">
-  
-  <!-- Project Cards -->
-  <a href="https://github.com/luiizr/FitHub">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=luiizr&repo=Fithub&theme=react&border_color=00bfbf" />
-  </a>
-  <a href="https://github.com/luiizr/Vetores-Dinamicos">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=luiizr&repo=Vetores-Dinamicos&theme=react&border_color=00bfbf" />
-  </a>
-</div>
+**Ferramentas**<br/>
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=f05032)
+![Nx](https://img.shields.io/badge/Nx%20Monorepo-0d1117?style=for-the-badge&logo=nx&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2ead33)
+![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=vscodium&logoColor=2f80ed)
 
-<br>
-
-<!-- <h2 align="center">📈 GitHub Activity</h2> -->
+**IA e automação:** RAG · OpenRouter · Groq · Playwright · Baileys / Evolution API
 
 <div align="center">
-  
-  <!-- GitHub Snake Graph -->
-  <!-- <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luiizr/luiizr/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luiizr/luiizr/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/luiizr/luiizr/output/github-contribution-grid-snake.svg">
-  </picture> -->
-  
-  <!-- GitHub Trophy -->
-  <div align="center">
-<!--     <img src="https://github-profile-trophy.vercel.app/?username=luiizr&theme=onedark&row=2&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" /> -->
-<!--   </div> -->
-</div>
-
-<br>
-
-<!-- <h2 align="center">📺 Latest YouTube Videos</h2> -->
-
-<!-- YouTube: Recent Videos -->
-<div align="center">
-  
-  <!-- Replace with your actual YouTube video cards -->
-  <a href="https://youtu.be/video1">
-<!--     <img src="https://img.youtube.com/vi/video1/mqdefault.jpg" height="120"> -->
-<!--   </a> -->
-<!--   <a href="https://youtu.be/video2"> -->
-<!--     <img src="https://img.youtube.com/vi/video2/mqdefault.jpg" height="120"> -->
-<!--   </a> -->
-<!--   <a href="https://youtu.be/video3"> -->
-<!--     <img src="https://img.youtube.com/vi/video3/mqdefault.jpg" height="120"> -->
-<!--   </a> -->
-<!-- </div> -->
-
-<br>
-
-<div align="center">
-<!--   <img src="https://spotify-github-profile.vercel.app/api/view?uid=your_spotify_id&cover_image=true&theme=novatorem" alt="Spotify Listening" /> -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" />
 </div>
